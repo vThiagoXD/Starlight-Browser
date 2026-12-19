@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".28"/><stop offset=".5" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".14"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/>
+<path d="M256 78C264 176 292 226 434 256C292 286 264 336 256 434C248 336 220 286 78 256C220 226 248 176 256 78Z" fill="#000" stroke="#000" stroke-width="30" stroke-linejoin="round"/></mask>
+</defs>
+<rect x="14" y="14" width="484" height="484" rx="150" fill="#050507"/>
+<rect x="17" y="17" width="478" height="478" rx="147" fill="none" stroke="url(#e)" stroke-width="3"/>
+<circle cx="256" cy="256" r="190" fill="url(#glow)"/>
+<g id="mk" color="#fff">
+<g fill="none" stroke="currentColor" stroke-linecap="round" mask="url(#cut)">
+<ellipse cx="256" cy="256" rx="214" ry="66" transform="rotate(-35 256 256)" stroke-width="6" opacity=".9"/>
+<ellipse cx="256" cy="256" rx="214" ry="66" transform="rotate(-35 256 256) translate(0 44)" stroke-width="3.5" opacity=".4"/>
+<ellipse cx="256" cy="256" rx="214" ry="66" transform="rotate(-35 256 256) translate(0 -44)" stroke-width="3.5" opacity=".4"/>
+</g>
+<path d="M256 78C264 176 292 226 434 256C292 286 264 336 256 434C248 336 220 286 78 256C220 226 248 176 256 78Z" fill="currentColor"/>
+<path d="M398 92C400 110 406 116 424 118C406 120 400 126 398 144C396 126 390 120 372 118C390 116 396 110 398 92Z" fill="currentColor"/>
+<circle cx="112" cy="404" r="5" fill="currentColor" opacity=".7"/><circle cx="150" cy="120" r="3.5" fill="currentColor" opacity=".5"/>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+/target
+*.exe
+*.zip
+*.pdb
+# local data written next to the app during development
+.starlight*
+.brisa*
